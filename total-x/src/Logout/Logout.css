@@ -1,0 +1,12 @@
+.logout-button{
+    background: linear-gradient(145deg,green,yellow);
+    border: none;
+    height: 30px;
+   
+
+}
+.logo{
+    position: fixed;
+    justify-content: left;
+
+}

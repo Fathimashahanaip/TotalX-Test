@@ -1,0 +1,22 @@
+.form-data{
+    gap: 4px;
+    margin-bottom: 25px;
+}
+.login-button{
+    background: linear-gradient(135deg,green,yellow);
+    border: none;
+    height: 30px;
+    justify-content: center;
+}
+.input-f{
+    margin-bottom: 25px;
+    
+    height: 30px;
+    width: 100%;
+}
+.signup{
+    color: brown;
+}
+.logoimage{
+    padding-left: 240px;
+}
